@@ -4,94 +4,90 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lone Star Roofing & Exterior Pros | Austin, TX</title>
-  <script src="https://tailwindcss.com"></script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.6; }
+    .top-bar { background: #f59e0b; color: #0f172a; text-align: center; font-size: 13px; font-weight: 700; padding: 10px 16px; }
+    header { background: #0f172a; color: #fff; padding: 16px 20px; border-bottom: 1px solid #1e293b; position: sticky; top: 0; z-index: 50; }
+    .nav-inner { max-width: 1040px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 20px; font-weight: 900; letter-spacing: -0.5px; }
+    .logo span { color: #f59e0b; }
+    .btn-sm { background: #f59e0b; color: #0f172a; text-decoration: none; font-weight: 800; padding: 10px 18px; border-radius: 8px; font-size: 14px; }
+    .hero { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #fff; padding: 64px 20px 80px; text-align: center; }
+    .badge { display: inline-block; background: rgba(245, 158, 11, 0.15); color: #fcd34d; font-size: 12px; font-weight: 700; padding: 6px 14px; border-radius: 999px; margin-bottom: 18px; border: 1px solid rgba(245, 158, 11, 0.3); }
+    .hero h1 { font-size: 34px; font-weight: 900; line-height: 1.15; max-width: 720px; margin: 0 auto 18px; }
+    .hero p { color: #cbd5e1; font-size: 17px; max-width: 600px; margin: 0 auto 30px; }
+    .cta-group { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .btn-primary { background: #f59e0b; color: #0f172a; text-decoration: none; font-weight: 900; padding: 16px 28px; border-radius: 12px; font-size: 16px; box-shadow: 0 10px 25px rgba(245, 158, 11, 0.3); }
+    .btn-secondary { background: #1e293b; color: #fff; text-decoration: none; font-weight: 700; padding: 16px 28px; border-radius: 12px; font-size: 16px; border: 1px solid #334155; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    .trust-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; background: #fff; padding: 24px; border-radius: 16px; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08); margin-top: -36px; border: 1px solid #e2e8f0; text-align: center; }
+    .trust-num { color: #d97706; font-size: 26px; font-weight: 900; }
+    .trust-label { font-size: 14px; color: #475569; font-weight: 600; }
+    .section { padding: 60px 20px; }
+    .section-title { text-align: center; font-size: 28px; font-weight: 900; margin-bottom: 32px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card { background: #fff; padding: 26px; border-radius: 16px; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04); }
+    .card h3 { font-size: 19px; font-weight: 800; margin-bottom: 8px; color: #0f172a; }
+    .card p { font-size: 14px; color: #475569; }
+    .quote-section { background: #0f172a; color: #fff; padding: 64px 20px; }
+    .form-box { max-width: 480px; margin: 0 auto; background: #1e293b; padding: 32px 24px; border-radius: 18px; border: 1px solid #334155; }
+    .form-box h2 { text-align: center; font-size: 24px; font-weight: 900; margin-bottom: 6px; }
+    .form-box p { text-align: center; color: #94a3b8; font-size: 14px; margin-bottom: 22px; }
+    input, select { width: 100%; padding: 14px; margin-bottom: 14px; border-radius: 10px; border: 1px solid #334155; background: #0f172a; color: #fff; font-size: 15px; }
+    button { width: 100%; background: #f59e0b; color: #0f172a; border: none; padding: 16px; border-radius: 10px; font-size: 17px; font-weight: 900; cursor: pointer; }
+    footer { background: #020617; color: #64748b; text-align: center; font-size: 12px; padding: 24px 16px; }
+    footer span { color: #fff; font-weight: 700; }
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-900 font-sans">
-  <div class="bg-amber-500 text-slate-950 text-center text-xs sm:text-sm font-bold py-2 px-4">
-    LIVE WEBSITE PREVIEW — Built by Apex Web Build ($1,200 Flat One-Time Setup • 48-Hour Launch)
-  </div>
-  <header class="bg-slate-900 text-white sticky top-0 z-50 shadow-md">
-    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
-      <div class="font-extrabold text-xl tracking-tight">LONE STAR <span class="text-amber-400">ROOFING</span></div>
-      <a href="#quote" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-4 py-2 rounded-lg text-sm transition">
-        Free Estimate
-      </a>
+<body>
+  <div class="top-bar">LIVE WEBSITE PREVIEW — Built by Apex Web Build ($1,200 Flat One-Time Setup • 48-Hour Launch)</div>
+  <header>
+    <div class="nav-inner">
+      <div class="logo">LONE STAR <span>ROOFING</span></div>
+      <a href="#quote" class="btn-sm">Free Estimate</a>
     </div>
   </header>
-  <section class="bg-slate-900 text-white py-16 sm:py-24 px-4">
-    <div class="max-w-5xl mx-auto text-center">
-      <span class="inline-block bg-amber-500/20 text-amber-300 text-xs font-semibold px-3 py-1 rounded-full mb-4">
-        ★★★★★ 5.0 Rated Local Contractor • Licensed & Insured
-      </span>
-      <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight mb-6">
-        Fast, Reliable Roof Repair & Replacement Built to Last
-      </h1>
-      <p class="text-slate-300 text-base sm:text-xl max-w-2xl mx-auto mb-8">
-        Protecting homeowners with honest inspections, storm damage restoration, and full roof replacements backed by a 10-year workmanship warranty.
-      </p>
-      <div class="flex flex-col sm:flex-row gap-4 justify-center">
-        <a href="#quote" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold px-8 py-4 rounded-xl text-lg shadow-lg transition">
-          Get Your Free Roof Inspection
-        </a>
-        <a href="tel:5125550199" class="bg-slate-800 hover:bg-slate-700 text-white font-bold px-8 py-4 rounded-xl text-lg border border-slate-700 transition">
-          Call (512) 555-0199
-        </a>
-      </div>
+  <section class="hero">
+    <div class="badge">★★★★★ 5.0 Rated Local Contractor • Licensed &amp; Insured</div>
+    <h1>Fast, Reliable Roof Repair &amp; Replacement Built to Last</h1>
+    <p>Protecting homeowners with honest inspections, storm damage restoration, and full roof replacements backed by a 10-year workmanship warranty.</p>
+    <div class="cta-group">
+      <a href="#quote" class="btn-primary">Get Your Free Roof Inspection</a>
+      <a href="tel:5125550199" class="btn-secondary">Call (512) 555-0199</a>
     </div>
   </section>
-  <section class="max-w-6xl mx-auto px-4 -mt-8">
-    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 bg-white p-6 rounded-2xl shadow-lg border border-slate-100 text-center">
-      <div>
-        <div class="text-amber-500 font-extrabold text-2xl">24/7</div>
-        <div class="text-sm text-slate-600 font-medium">Emergency Leak Response</div>
-      </div>
-      <div>
-        <div class="text-amber-500 font-extrabold text-2xl">100% Free</div>
-        <div class="text-sm text-slate-600 font-medium">On-Site Drone & Roof Estimates</div>
-      </div>
-      <div>
-        <div class="text-amber-500 font-extrabold text-2xl">10-Year</div>
-        <div class="text-sm text-slate-600 font-medium">Full Workmanship Guarantee</div>
-      </div>
+  <div class="container">
+    <div class="trust-grid">
+      <div><div class="trust-num">24/7</div><div class="trust-label">Emergency Leak Response</div></div>
+      <div><div class="trust-num">100% Free</div><div class="trust-label">On-Site Drone &amp; Roof Estimates</div></div>
+      <div><div class="trust-num">10-Year</div><div class="trust-label">Full Workmanship Guarantee</div></div>
+    </div>
+  </div>
+  <section class="section container">
+    <h2 class="section-title">Our Core Services</h2>
+    <div class="cards">
+      <div class="card"><h3>Storm &amp; Hail Damage</h3><p>Rapid tarping, leak sealing, and full insurance claim documentation to restore your roof fast.</p></div>
+      <div class="card"><h3>Full Roof Replacement</h3><p>Architectural shingles, metal roofing, and flat roofs installed on time and on budget.</p></div>
+      <div class="card"><h3>Preventive Maintenance</h3><p>Flashing repairs, gutter guards, and annual inspections that extend your roof's lifespan.</p></div>
     </div>
   </section>
-  <section class="max-w-6xl mx-auto px-4 py-16">
-    <h2 class="text-2xl sm:text-3xl font-extrabold text-center mb-10">Our Core Services</h2>
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
-        <h3 class="font-bold text-xl mb-2">Storm & Hail Damage</h3>
-        <p class="text-slate-600 text-sm">Rapid tarping, leak sealing, and full insurance claim documentation to restore your roof fast.</p>
-      </div>
-      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
-        <h3 class="font-bold text-xl mb-2">Full Roof Replacement</h3>
-        <p class="text-slate-600 text-sm">Architectural shingles, metal roofing, and flat roofs installed on time and on budget.</p>
-      </div>
-      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
-        <h3 class="font-bold text-xl mb-2">Preventive Maintenance</h3>
-        <p class="text-slate-600 text-sm">Flashing repairs, gutter guards, and annual inspections that extend your roof's lifespan.</p>
-      </div>
-    </div>
-  </section>
-  <section id="quote" class="bg-slate-900 text-white py-16 px-4">
-    <div class="max-w-xl mx-auto bg-slate-800 p-8 rounded-2xl border border-slate-700">
-      <h2 class="text-2xl font-extrabold mb-2 text-center">Request a Free Estimate</h2>
-      <p class="text-slate-400 text-sm text-center mb-6">Fill out the form below and our team will call you within 30 minutes.</p>
-      <form onsubmit="event.preventDefault(); alert('Demo Form Submitted! On your live site, this lead goes straight to your phone & email.');" class="space-y-4">
-        <input type="text" required placeholder="Full Name" class="w-full px-4 py-3 rounded-lg bg-slate-900 border border-slate-700 text-white" />
-        <input type="tel" required placeholder="Phone Number" class="w-full px-4 py-3 rounded-lg bg-slate-900 border border-slate-700 text-white" />
-        <select class="w-full px-4 py-3 rounded-lg bg-slate-900 border border-slate-700 text-white">
+  <section id="quote" class="quote-section">
+    <div class="form-box">
+      <h2>Request a Free Estimate</h2>
+      <p>Fill out the form below and our team will call you within 30 minutes.</p>
+      <form onsubmit="event.preventDefault(); alert('Demo Form Submitted! On your live site, this lead goes straight to your phone & email.');">
+        <input type="text" required placeholder="Full Name" />
+        <input type="tel" required placeholder="Phone Number" />
+        <select>
           <option>Roof Leak / Repair</option>
           <option>Full Roof Replacement</option>
           <option>Storm / Hail Inspection</option>
         </select>
-        <button type="submit" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold py-3.5 rounded-lg text-lg transition">
-          Get My Free Quote →
-        </button>
+        <button type="submit">Get My Free Quote →</button>
       </form>
     </div>
   </section>
-  <footer class="bg-slate-950 text-slate-400 text-center text-xs py-6 px-4">
-    © 2026 Lone Star Roofing Demo • Designed & Built by <span class="text-white font-semibold">Apex Web Build</span>
-  </footer>
+  <footer>© 2026 Lone Star Roofing Demo • Designed &amp; Built by <span>Apex Web Build</span></footer>
 </body>
 </html>
